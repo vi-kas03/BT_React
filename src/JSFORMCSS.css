@@ -1,0 +1,31 @@
+.box{
+    border:1px solid white;
+    height: 10em;
+    width: 30em;
+    background-color: skyblue;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+
+}
+
+.inputField{
+    border-radius: 3px;
+
+}
+
+.label{
+    font-size: 15px;
+    font-family: cursive;
+}
+
+.btn {
+    background-color: #007bff; /* Button background color */
+    color: white; /* Text color */
+    padding: 10px 20px; /* Space around text */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Text size */
+    cursor: pointer; /* Change cursor on hover */
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
